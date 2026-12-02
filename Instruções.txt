@@ -1,0 +1,7 @@
+Abra
+Cadastre-se
+Escolha o filme
+Escolha o assento
+Escolha o meio de pagamento
+Pegue o ingresso
+Fim
