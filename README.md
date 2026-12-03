@@ -76,3 +76,5 @@ Escolhe a forma de pagamento.
 O sistema realiza as validações necessárias.
 
 Após a confirmação da compra, o sistema apresenta uma mensagem de sucesso e registra as informações no histórico de compras.
+
+Equipe: Kayke, Hanzo, Erike, Lucas, Juan Luis
